@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#ff6b6b">
+  <meta name="description" content="六角形のタイルをスワップして同じ色やシンボルを3つ以上揃えるパズルゲーム">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="hex-match">
+  <meta name="application-name" content="hex-match">
+  <meta name="mobile-web-app-capable" content="yes">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icon-192.svg">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔶</text></svg>">
+  <link rel="mask-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔶</text></svg>" color="#ff6b6b">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <title>🔶 hex-match</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>🔶 hex-match</h1>
+    <p>六角形パズル — 同じ色を3つ揃えて消そう</p>
+  </header>
+
+  <main>
+    <div class="game-info">
+      <div class="info-item">スコア: <span id="scoreValue">0</span></div>
+      <div class="info-item">ステージ: <span id="stageValue">1</span>/5</div>
+      <div class="info-item">手数: <span id="movesValue">0</span></div>
+    </div>
+
+    <div class="game-board" id="gameBoard" role="grid" aria-label="ゲームボード"></div>
+
+    <div class="game-controls">
+      <button id="retryBtn" class="control-btn secondary" aria-label="最初からやり直す">🔄 リトライ</button>
+      <button id="nextStageBtn" class="control-btn primary" disabled aria-label="次のステージへ進む">次のステージ ➡️</button>
+    </div>
+
+    <div class="donation">
+      <p>☕ このゲームが楽しめましたか？</p>
+      <div class="donation-buttons">
+        <a href="https://ko-fi.com/" target="_blank" rel="noopener noreferrer" class="donate-btn kofi" aria-label="Ko-fiで支援">🎁 Ko-fi</a>
+        <a href="https://www.buymeacoffee.com/" target="_blank" rel="noopener noreferrer" class="donate-btn bmc" aria-label="Buy Me a Coffeeで支援">☕ Buy Me a Coffee</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>六角形タイルをスワップして3つ以上揃えるカジュアルパズルゲーム</p>
+    <p class="copyright">&copy; 2026 hex-match</p>
+  </footer>
+</div>
+
+<div id="toast" class="toast" role="alert" aria-live="assertive"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#0f0f1a"/>
+  <!-- Hexagon shape -->
+  <polygon points="256,64 448,192 448,448 256,576 64,448 64,192" fill="#ff6b6b"/>
+</svg>
